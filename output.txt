@@ -1,0 +1,100 @@
+
+
+configs/benchmarks/MiBench_ARM/automotive/basicmath/basicmath_large
+No. of checkpoints taken: 1508
+Average no. of dirty blocks in a backup: 0.0
+Total dirty Blocks backed up through the whole simulation: 0.0
+CPI: 1.9000724981122117
+L1 data cache replacements: 561033.0
+L1 data Misses: 561502.0
+Bytes written to main memory: 2560.0
+Total writebacks from L1 cache: 19.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/automotive/qsort/qsort_large
+No. of checkpoints taken: 188
+Average no. of dirty blocks in a backup: 0.2074468085106383
+Total dirty Blocks backed up through the whole simulation: 39.0
+CPI: 1.5404705789579212
+L1 data cache replacements: 1561685.0
+L1 data Misses: 2230155.0
+Bytes written to main memory: 20679488.0
+Total writebacks from L1 cache: 350137.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/automotive/susan/susan
+No. of checkpoints taken: 87
+Average no. of dirty blocks in a backup: 0.0
+Total dirty Blocks backed up through the whole simulation: 0.0
+CPI: 1.3615473420384085
+L1 data cache replacements: 863655.0
+L1 data Misses: 873228.0
+Bytes written to main memory: 443776.0
+Total writebacks from L1 cache: 25968.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/security/sha/sha
+No. of checkpoints taken: 32
+Average no. of dirty blocks in a backup: 0.0
+Total dirty Blocks backed up through the whole simulation: 0.0
+CPI: 1.2668675114064991
+L1 data cache replacements: 116.0
+L1 data Misses: 537.0
+Bytes written to main memory: 3072.0
+Total writebacks from L1 cache: 23.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/telecomm/FFT/fft
+No. of checkpoints taken: 437
+Average no. of dirty blocks in a backup: 0.07551487414187644
+Total dirty Blocks backed up through the whole simulation: 33.0
+CPI: 1.352611531949678
+L1 data cache replacements: 3606299.0
+L1 data Misses: 3686321.0
+Bytes written to main memory: 60165120.0
+Total writebacks from L1 cache: 706654.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/telecomm/CRC32/crc
+No. of checkpoints taken: 852
+Average no. of dirty blocks in a backup: 0.0
+Total dirty Blocks backed up through the whole simulation: 0.0
+CPI: 1.3475705100439432
+L1 data cache replacements: 39113.0
+L1 data Misses: 39506.0
+Bytes written to main memory: 2816.0
+Total writebacks from L1 cache: 22.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/office/stringsearch/search_large
+No. of checkpoints taken: 2
+Average no. of dirty blocks in a backup: 0.0
+Total dirty Blocks backed up through the whole simulation: 0.0
+CPI: 1.4848379288428513
+L1 data cache replacements: 19799.0
+L1 data Misses: 20998.0
+Bytes written to main memory: 16768.0
+Total writebacks from L1 cache: 350.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/network/dijkstra/dijkstra_large
+No. of checkpoints taken: 75
+Average no. of dirty blocks in a backup: 0.30666666666666664
+Total dirty Blocks backed up through the whole simulation: 23.0
+CPI: 1.5607689553935522
+L1 data cache replacements: 782937.0
+L1 data Misses: 791096.0
+Bytes written to main memory: 327104.0
+Total writebacks from L1 cache: 19155.0
+-----------------------------------------------------------------
+
+configs/benchmarks/MiBench_ARM/automotive/bitcount/bitcnts
+No. of checkpoints taken: 177
+Average no. of dirty blocks in a backup: 3.401129943502825
+Total dirty Blocks backed up through the whole simulation: 602.0
+CPI: 1.082947564017394
+L1 data cache replacements: 67.0
+L1 data Misses: 415.0
+Bytes written to main memory: 2368.0
+Total writebacks from L1 cache: 18.0
+-----------------------------------------------------------------
